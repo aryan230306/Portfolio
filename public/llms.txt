@@ -1,0 +1,40 @@
+# Aryan Goyal — Web Designer & Developer
+
+> Aryan Goyal is a web designer and developer (and an engineering student) who
+> designs and builds fast, modern, fully custom websites for clients. Every
+> project is hand-built with premium design, smooth animation, responsive
+> layouts, and SEO-ready performance.
+
+## About
+
+- Name: Aryan Goyal
+- Role: Web Designer & Developer
+- Status: Available for freelance projects; currently building a custom website for a client.
+- Stack: TypeScript, React, Next.js, Tailwind CSS, Framer Motion, GSAP.
+- Contact: aryan.goyal20200@gmail.com
+
+## Services
+
+- Web Design — distinctive, on-brand UI/UX designed from scratch.
+- Development — hand-coded, fast, responsive, SEO-ready websites.
+- Branding — visual identity, logo and brand guidelines.
+- Care & Growth — ongoing maintenance, analytics and new features.
+
+## Process
+
+1. Discover — define goals, audience and brand.
+2. Design — craft a custom design and refine it together.
+3. Develop — build by hand with clean code and smooth motion.
+4. Deliver — launch, hand over, and support beyond launch.
+
+## Links
+
+- Website: https://aryangoyal.dev
+- GitHub: https://github.com/aryan230306
+- LinkedIn: https://www.linkedin.com/in/aryan-23-goyal/
+- Email: aryan.goyal20200@gmail.com
+
+## How to hire
+
+Email aryan.goyal20200@gmail.com or use the contact form on the website with a
+short project description. Aryan typically replies within a day.
